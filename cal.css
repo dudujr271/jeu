@@ -1,0 +1,79 @@
+.cal{
+    background-color: black;
+     width: 350px;
+    height: 550px; 
+    border-radius: 20px;
+    margin-left: 500px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    
+  
+}
+body{
+    background-color: grey;
+}
+.nomcal{
+    background-color: rosybrown;
+    margin-top: 20px;
+    border-radius: 70px;
+    width: 300px;
+    height: 110px;
+    margin-left: 27px;
+    text-align: center;
+}
+.nomcal h2{
+    margin-top: 35px;
+}
+
+.cal_result{
+    height: 90px;
+    border-radius: 2px;
+    background-color: grey;
+    margin-top:5px;
+    width: 310px;
+    margin-left: 20px;
+}
+.cal_result h1{
+    margin-left: 72%;
+}
+.cal_chif{
+   margin-top: 10px;
+    height: 310px;
+    display: flex;
+    flex-direction: column;
+
+
+}
+span{
+    width: 60px;
+    height: 50px;
+    border-radius: 35px;
+    background-color: rgba(63, 61, 61, 0.728);
+    font-size: 30px;
+    text-align: center;
+}
+.div1,.div2{
+    width: 350px;
+    height: 200px;
+     display: flex;
+     gap: 25px;
+     margin-left: 10px;
+}
+.op{
+    background-color: rgb(255, 140, 0);
+}
+.op1{
+    background-color: grey;
+    color: black;
+}
+
+.op:hover{
+    background-color: rgba(128, 128, 128, 0.322);
+}
+.op1:hover{
+     background-color: white;
+}
+span:hover{
+    background-color: grey;
+}
